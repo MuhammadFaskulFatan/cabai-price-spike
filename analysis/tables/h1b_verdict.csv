@@ -1,0 +1,13 @@
+grup,harga,sisi,efek_utama_pct,p_utama,tanda_sama_di_semua_cek,keputusan
+cabai_merah,pedagang besar,basah,-1.850482876746129,0.7408827075180113,False,tidak terbukti
+cabai_merah,pedagang besar,kering,10.157823217857654,0.08991442508764824,True,tidak terbukti
+cabai_merah,eceran,basah,-1.1822512203945257,0.804229645834664,False,tidak terbukti
+cabai_merah,eceran,kering,7.289587395469499,0.15757672498204922,True,tidak terbukti
+cabai_merah,produsen (pembanding),basah,-5.16717678691927,0.42241231257597134,False,tidak terbukti
+cabai_merah,produsen (pembanding),kering,9.040359112846751,0.1830431625921749,False,tidak terbukti
+cabai_rawit,pedagang besar,basah,-10.7382872690706,0.021319257059977836,True,dibantah
+cabai_rawit,pedagang besar,kering,10.531062865534446,0.054659305424508364,True,tidak terbukti
+cabai_rawit,eceran,basah,-8.428421560743915,0.04086748116376593,True,dibantah
+cabai_rawit,eceran,kering,7.705913426940492,0.09246931807407566,True,tidak terbukti
+cabai_rawit,produsen (pembanding),basah,-11.98847624522077,0.025608177623472228,True,dibantah
+cabai_rawit,produsen (pembanding),kering,11.787159755437337,0.13870812331673266,True,tidak terbukti
