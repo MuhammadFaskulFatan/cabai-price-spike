@@ -224,3 +224,6 @@ __marimo__/
 
 # Interim: parquet hasil transform bisa dibuat ulang dari raw (python -m pipeline.run --stage transform)
 data/interim/*.parquet
+
+# PDF Statistik Hortikultura BPS (150 MB) disimpan lokal; angka yang dipakai ada di CSV
+data/raw/statistik_hortikultura/pdf/
