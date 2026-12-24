@@ -17,12 +17,12 @@ Untuk rawit, pasokan Kramat Jati (-0,74; p < 0,001) dan panen nasional (-0,68; p
 
 | Lonjakan | Pasokan Kramat Jati | Panen nasional terhadap normal |
 | --- | --- | --- |
-| Nov-Des 2023 | -20% | -21% |
-| Jan-Apr 2025 | -34% | +14% |
-| Des 2025 | -16% | +12% |
-| Mar 2026 | -29% | belum ada angka tetap |
+| Nov-Des 2023 | -17% | -21% |
+| Jan-Apr 2025 | -41% | +14% |
+| Des 2025 | -33% | +12% |
+| Mar 2026 | -24% | belum ada angka tetap |
 
-Dari 11 bulan saat pasokan turun >= 10%, 6 bulan harga melonjak. Dari 30 bulan lain, 2 bulan (keduanya lanjutan lonjakan). Untuk cabai merah: 3 dari 11 dan 2 dari 30.
+Angka pasokan = rawit merah + hijau, supaya cakupannya sama dengan harga dan panen "cabai rawit" (versi awal tabel ini hanya memakai rawit merah: -20%, -34%, -16%, -29%). Dari 13 bulan saat pasokan turun >= 10%, 6 bulan harga melonjak; dari 28 bulan lain, 2 bulan. Ambang 10% dipilih setelah melihat data, jadi hanya deskriptif.
 
 ## Yang tidak terbukti
 
