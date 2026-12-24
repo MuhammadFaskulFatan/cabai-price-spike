@@ -36,3 +36,14 @@ Dari 11 bulan saat pasokan turun >= 10%, 6 bulan harga melonjak. Dari 30 bulan l
 - Kramat Jati hanya satu pasar induk di Jakarta, 44 bulan (Jan 2023-Agu 2026), dan pasokannya punya trend turun yang belum dijelaskan.
 - Harga dan pasokan bisa saling memengaruhi.
 - Satu lonjakan 2026 (Sep-Okt) belum tercakup edisi terakhir (September 2026).
+
+## Tambahan: apakah Kramat Jati mewakili Indonesia? (D-73, D-74)
+
+Script `analysis/h8b_representative.py`. Pasokan Kramat Jati diuji terhadap harga eceran di 34 provinsi.
+
+| | Jawa | Luar Jawa |
+| --- | --- | --- |
+| Cabai rawit | 6 dari 6 provinsi lolos | 10 dari 28 lolos |
+| Cabai merah | 6 dari 6 | 19 dari 28 |
+
+Untuk rawit syarat D-73 tidak terpenuhi. Di Sumatera Utara, Sumatera Barat, Aceh, NTT, Maluku Utara, dan sebagian Sulawesi hubungannya tidak terlihat. Klaim untuk rawit dibatasi ke Jawa dan sekitarnya.

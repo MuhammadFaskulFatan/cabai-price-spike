@@ -1,0 +1,69 @@
+grup,provinsi,jawa,n,elastisitas,p,elastisitas_fd,p_fd,q,lolos
+cabai_rawit,Aceh,False,44,0.0139,0.952,-0.1581,0.1581,0.952,False
+cabai_rawit,Sumatera Utara,False,44,0.0781,0.8396,-0.3131,0.0938,0.89,False
+cabai_rawit,Sumatera Barat,False,44,0.2311,0.486,-0.1948,0.2277,0.5901,False
+cabai_rawit,Riau,False,44,-0.2322,0.3988,-0.4984,0.0002,0.5022,False
+cabai_rawit,Kepulauan Riau,False,44,-0.5966,0.0054,-0.5935,0.0,0.0154,True
+cabai_rawit,Jambi,False,44,-0.652,0.0273,-0.8362,0.0,0.0546,False
+cabai_rawit,Bengkulu,False,44,-0.3564,0.2659,-0.6091,0.0005,0.3617,False
+cabai_rawit,Sumatera Selatan,False,44,-0.3477,0.2119,-0.7759,0.0,0.3132,False
+cabai_rawit,Kepulauan Bangka Belitung,False,44,-0.4775,0.0213,-0.6347,0.0003,0.0453,True
+cabai_rawit,Lampung,False,44,-0.8718,0.0002,-0.9163,0.0,0.0006,True
+cabai_rawit,Banten,True,44,-1.0383,0.0,-1.0526,0.0,0.0001,True
+cabai_rawit,Jawa Barat,True,44,-0.9532,0.0,-0.995,0.0,0.0,True
+cabai_rawit,DKI Jakarta,True,44,-0.8427,0.0001,-0.9091,0.0,0.0005,True
+cabai_rawit,Jawa Tengah,True,44,-1.1328,0.0,-1.1919,0.0,0.0,True
+cabai_rawit,DI Yogyakarta,True,44,-1.1338,0.0,-1.0599,0.0,0.0,True
+cabai_rawit,Jawa Timur,True,44,-1.3529,0.0,-1.322,0.0,0.0,True
+cabai_rawit,Bali,False,44,-0.9955,0.0,-1.0384,0.0,0.0001,True
+cabai_rawit,Nusa Tenggara Barat,False,44,-1.5277,0.0,-1.2493,0.0,0.0,True
+cabai_rawit,Nusa Tenggara Timur,False,44,0.0448,0.6501,0.1282,0.1772,0.7368,False
+cabai_rawit,Kalimantan Barat,False,44,-0.5834,0.0002,-0.4422,0.0026,0.0007,True
+cabai_rawit,Kalimantan Selatan,False,44,-0.5611,0.0181,-0.6151,0.0001,0.0434,True
+cabai_rawit,Kalimantan Tengah,False,44,-0.5455,0.0371,-0.6056,0.0016,0.0676,False
+cabai_rawit,Kalimantan Timur,False,44,-0.5776,0.0008,-0.5697,0.0,0.0023,True
+cabai_rawit,Kalimantan Utara,False,44,-0.0884,0.6252,-0.3352,0.0005,0.7329,False
+cabai_rawit,Gorontalo,False,44,-0.4053,0.0911,-0.1916,0.4417,0.1407,False
+cabai_rawit,Sulawesi Selatan,False,44,-0.5959,0.0191,-0.6846,0.0004,0.0434,True
+cabai_rawit,Sulawesi Tenggara,False,44,0.4628,0.2236,-0.1849,0.0562,0.3168,False
+cabai_rawit,Sulawesi Tengah,False,44,-0.2146,0.3388,-0.1734,0.3402,0.4431,False
+cabai_rawit,Sulawesi Utara,False,44,-0.3722,0.0631,-0.2018,0.2225,0.1072,False
+cabai_rawit,Sulawesi Barat,False,44,-0.3992,0.0711,-0.3947,0.0272,0.1152,False
+cabai_rawit,Maluku,False,44,-0.5155,0.0378,-0.1875,0.308,0.0676,False
+cabai_rawit,Maluku Utara,False,44,0.0326,0.8638,0.3766,0.0235,0.89,False
+cabai_rawit,Papua,False,44,-0.5327,0.0105,-0.1589,0.1067,0.0276,True
+cabai_rawit,Papua Barat,False,44,-0.0712,0.701,-0.3008,0.1388,0.7688,False
+cabai_merah,Aceh,False,44,-1.3302,0.0,-1.0389,0.0003,0.0,True
+cabai_merah,Sumatera Utara,False,44,-1.3237,0.0,-1.0409,0.0008,0.0,True
+cabai_merah,Sumatera Barat,False,44,-1.2252,0.0,-0.9294,0.0006,0.0,True
+cabai_merah,Riau,False,44,-1.0243,0.0,-0.8095,0.0023,0.0,True
+cabai_merah,Kepulauan Riau,False,44,-0.8893,0.0,-0.7035,0.0002,0.0,True
+cabai_merah,Jambi,False,44,-1.3723,0.0,-1.1488,0.0,0.0,True
+cabai_merah,Bengkulu,False,44,-1.152,0.0,-0.8672,0.0,0.0,True
+cabai_merah,Sumatera Selatan,False,44,-0.9023,0.0,-0.8032,0.0,0.0,True
+cabai_merah,Kepulauan Bangka Belitung,False,44,-1.0237,0.0,-0.8183,0.0,0.0,True
+cabai_merah,Lampung,False,44,-1.1728,0.0,-0.9,0.0,0.0,True
+cabai_merah,Banten,True,44,-1.0712,0.0,-0.8018,0.0,0.0,True
+cabai_merah,Jawa Barat,True,44,-0.9811,0.0,-0.7551,0.0,0.0,True
+cabai_merah,DKI Jakarta,True,44,-0.8538,0.0,-0.6295,0.0,0.0,True
+cabai_merah,Jawa Tengah,True,44,-1.1713,0.0,-0.9389,0.0,0.0,True
+cabai_merah,DI Yogyakarta,True,44,-0.993,0.0,-0.7764,0.0,0.0,True
+cabai_merah,Jawa Timur,True,44,-1.2662,0.0,-0.9249,0.0,0.0,True
+cabai_merah,Bali,False,44,-1.1433,0.0,-0.8026,0.0,0.0,True
+cabai_merah,Nusa Tenggara Barat,False,44,-0.8055,0.0,-0.59,0.0,0.0,True
+cabai_merah,Nusa Tenggara Timur,False,44,-0.2313,0.0016,0.0142,0.7721,0.0022,True
+cabai_merah,Kalimantan Barat,False,44,-0.0029,0.9759,-0.0951,0.1314,0.9759,False
+cabai_merah,Kalimantan Selatan,False,44,-0.7612,0.0003,-0.5279,0.0,0.0004,True
+cabai_merah,Kalimantan Tengah,False,44,-0.3839,0.0061,-0.2879,0.0012,0.0084,True
+cabai_merah,Kalimantan Timur,False,44,-0.6037,0.0,-0.2853,0.0,0.0,True
+cabai_merah,Kalimantan Utara,False,44,-0.2318,0.0934,-0.1423,0.0051,0.1128,False
+cabai_merah,Gorontalo,False,44,-0.0724,0.6972,-0.0399,0.7173,0.7183,False
+cabai_merah,Sulawesi Selatan,False,44,-0.9151,0.0,-0.4469,0.0,0.0,True
+cabai_merah,Sulawesi Tenggara,False,44,-0.6985,0.0,-0.3488,0.0025,0.0,True
+cabai_merah,Sulawesi Tengah,False,44,-0.2126,0.242,-0.0319,0.7923,0.2743,False
+cabai_merah,Sulawesi Utara,False,44,-0.3996,0.0962,-0.1489,0.1882,0.1128,False
+cabai_merah,Sulawesi Barat,False,44,-0.8866,0.0,-0.4842,0.0,0.0,True
+cabai_merah,Maluku,False,44,-0.0775,0.5796,-0.087,0.1301,0.6159,False
+cabai_merah,Maluku Utara,False,44,-0.0797,0.4457,0.3319,0.0002,0.4888,False
+cabai_merah,Papua,False,44,-0.2213,0.0854,-0.0358,0.8296,0.1095,False
+cabai_merah,Papua Barat,False,44,0.1433,0.087,0.0105,0.9343,0.1095,False
