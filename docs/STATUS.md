@@ -4,6 +4,8 @@
 
 **Pembaruan 1 Des 2026.** Setelah case study terbit, review menemukan bahwa klaim "kemarau paling jelas berhubungan dengan lonjakan" terlalu kuat dan pertanyaan publik soal hujan belum diuji langsung. Uji tambahan H1b dijalankan dengan aturan yang ditulis lebih dulu (D-67), hasilnya di D-68 dan `analysis/10_h1b_report.md`. Rekomendasi akhir dan README ikut diperbarui. Pekerjaan ini ada di branch `revisi-cerita-cabai`.
 
+**Pembaruan 24 Des 2026.** Data panen bulanan BPS dan pasokan Pasar Induk Kramat Jati ditambahkan. H7 dan H8 (D-69 sampai D-74) mengubah jawaban inti: panen yang banyak belum tentu sampai ke pasar. Halaman case study ditulis ulang mengikuti temuan ini (D-75).
+
 Tahap berikutnya adalah penyusunan case study untuk portfolio. Case study disusun di luar repository ini dan merujuk ke laporan, chart, dan keputusan yang ada di sini. Repository tidak lagi menerima perubahan analisis, kecuali future work yang tercatat di bawah dan di `analysis/09_final_recommendations.md` bagian 4.
 
 ## Fase 7: pre-publish cleanup (selesai)

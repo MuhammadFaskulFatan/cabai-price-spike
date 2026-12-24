@@ -1,5 +1,7 @@
 # H1b: uji tambahan setelah publikasi case study
 
+> **Koreksi 24 Des 2026.** Hitungan "7 dari 10 lonjakan rawit selesai dalam 1-2 bulan" memasukkan lonjakan Sep-Okt 2026, padahal data berhenti di Oktober sehingga lonjakan itu belum bisa disebut selesai. Yang benar: 6 dari 9.
+
 Script: `analysis/h1b_rain_short_term.py`. Tabel: `analysis/tables/h1b_*.csv`. Chart: `analysis/figures/h1b_rain_before_spikes.png`. Rencana dan aturan keputusan: D-67, ditulis dan di-commit sebelum script dijalankan.
 
 Latar: review case study menemukan dua celah.

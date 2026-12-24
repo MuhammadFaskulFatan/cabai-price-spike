@@ -1,5 +1,7 @@
 # Alur kerja proyek
 
+> **Koreksi 24 Des 2026 (D-71, D-75).** Dua data yang di dokumen ini disebut tidak tersedia ternyata terbit untuk umum: produksi dan luas panen nasional per bulan (Statistik Hortikultura BPS) dan pasokan Pasar Induk Kramat Jati per bulan (Statistik Terkini Ekonomi Pertanian, Kementan). Keduanya dipakai di H7 dan H8. Teks di bawah dibiarkan sebagai catatan keadaan 19 Nov 2026.
+
 Dokumen ini menjelaskan cara saya mengerjakan proyek ini: urutan fase, aturan kerja, dan aturan kualitas data. Tujuan proyeknya menunjukkan cara kerja end-to-end seorang Business Analyst / Data Analyst, dari problem framing, requirements, desain, build, dan validasi sampai temuan dan rekomendasi. Acuan requirements ada di [Project Charter](00_project_charter.md). Setiap perubahan rencana tercatat di [decision log](decision_log.md) dengan nomor D-xx.
 
 ## Pertanyaan dan scope

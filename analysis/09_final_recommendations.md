@@ -11,6 +11,8 @@ Setiap rekomendasi menyebut:
 
 Tidak ada angka efektivitas intervensi yang diklaim. Semua angka redaman di skenario adalah asumsi (D-64).
 
+> **Pembaruan 24 Des 2026 (D-75).** Jawaban inti diperbarui oleh [H7](11_h7_report.md) dan [H8](12_h8_report.md): panen nasional turun hanya di 3 dari 7 lonjakan rawit, sedangkan pasokan ke Pasar Induk Kramat Jati turun di awal keempat lonjakan yang datanya ada. Saran tambahan: pantau pasokan pasar induk setiap minggu bersama angka panen, dan kumpulkan data yang sama dari pasar induk lain. Lama lonjakan yang benar: 6 dari 9 lonjakan rawit yang sudah selesai berlangsung 1-2 bulan. Tabel di bawah adalah keadaan 1 Des 2026.
+
 ## 1. Jawaban atas pertanyaan inti
 
 **Kalau produksi cabai nasional cukup, kenapa harga tetap melonjak di banyak daerah?**

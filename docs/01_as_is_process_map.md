@@ -1,5 +1,7 @@
 # AS-IS Process Map: Rantai Pasok Cabai
 
+> **Koreksi 24 Des 2026 (D-71, D-75).** Dua data yang di dokumen ini disebut tidak tersedia ternyata terbit untuk umum: produksi dan luas panen nasional per bulan (Statistik Hortikultura BPS) dan pasokan Pasar Induk Kramat Jati per bulan (Statistik Terkini Ekonomi Pertanian, Kementan). Keduanya dipakai di H7 dan H8. Teks di bawah dibiarkan sebagai catatan keadaan 19 Nov 2026.
+
 Dokumen ini menggambarkan bagaimana cabai bergerak dari petani sampai konsumen **saat ini**, beserta faktor yang memengaruhi volume dan harga di tiap tahap. Tujuannya satu: menunjukkan di titik mana data publik bisa mengamati rantai ini, dan di titik mana tidak.
 
 > **Catatan sumber.** Gambaran ini disusun dari secondary research (pernyataan pejabat, pedagang, petani, dan penelitian yang dikutip media; lihat daftar sumber di Project Charter), bukan dari wawancara atau survei lapangan. Detail tiap tahap (misalnya peran pengepul) perlu dibaca sebagai generalisasi, dan bisa berbeda antar sentra.

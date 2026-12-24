@@ -1,5 +1,7 @@
 # Project Charter & Requirements: Harga Cabai Melonjak di Tengah Surplus Produksi
 
+> **Koreksi 24 Des 2026 (D-71, D-75).** Dua data yang di dokumen ini disebut tidak tersedia ternyata terbit untuk umum: produksi dan luas panen nasional per bulan (Statistik Hortikultura BPS) dan pasokan Pasar Induk Kramat Jati per bulan (Statistik Terkini Ekonomi Pertanian, Kementan). Keduanya dipakai di H7 dan H8. Teks di bawah dibiarkan sebagai catatan keadaan 19 Nov 2026.
+
 Versi baseline, 19 November 2026. Dokumen ini adalah requirements awal proyek dan tidak diubah lagi kecuali bagian H5 (D-27, D-56). Perubahan sesudahnya tercatat di [decision log](decision_log.md); aturan kualitas data yang berlaku ada di [alur kerja proyek](00_project_workflow.md), karena beberapa aturan di bawah (Kalman, Chow-Lin, gap 1-2 bulan) kemudian dibatalkan (D-42, D-43).
 
 ## Executive summary

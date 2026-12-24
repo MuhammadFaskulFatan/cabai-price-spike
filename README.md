@@ -8,15 +8,17 @@ Proyek ini menjawab pertanyaan itu dari data publik 2019-2026 untuk cabai merah 
 
 | Pertanyaan | Jawaban singkat | Laporan |
 | --- | --- | --- |
-| Benarkah produksi surplus? | Di atas kertas, ya. Menurut prognosa Bapanas 2022-2026, produksi 1,4-1,7 kali kebutuhan dan melebihi kebutuhan di setiap bulan. Tetapi angka bulanannya sebagian besar proyeksi, sehingga kekurangan panen di bulan tertentu tidak terlihat | [H1b](analysis/10_h1b_report.md) |
-| Apakah lonjakan terjadi karena satu-dua daerah kekurangan? | Tidak. Lonjakan terjadi serentak secara nasional, dan disparitas harga antarprovinsi justru menyempit saat guncangan. Daerah yang jauh dari sentra mahal secara struktural | [H3](analysis/03_h3_report.md) |
-| Apakah cuaca di sentra menggerakkan harga? | Sebagian. Musim yang lebih kering dari normal menaikkan harga produsen cabai rawit sekitar 13% tiga bulan kemudian, dan harga eceran di provinsi sentra sekitar 6%. Hujan berlebih tidak menaikkan harga, baik dalam waktu dekat maupun beberapa bulan kemudian. Tetapi lonjakan besar tidak punya satu pola cuaca: dari 10 lonjakan rawit nasional, 5 didahului bulan-bulan yang lebih basah dan 3 yang lebih kering | [H1](analysis/06_h1_report.md), [H6](analysis/05_h6_report.md), [H1b](analysis/10_h1b_report.md) |
-| Apakah Lebaran pemicunya? | Bulan Idulfitri tidak lebih mahal setelah musim, pasokan, dan cuaca dikontrol. Cabai merah cenderung lebih mahal sebulan sebelumnya | [H6](analysis/05_h6_report.md) |
-| Di level rantai pasok mana lonjakan dimulai? | Harga eceran bergerak sekitar satu minggu lebih dulu dari pedagang besar, dan transmisinya simetris. Peran petani belum terbaca karena harga produsen PIHPS hanya berubah di sekitar 22% minggu | [H2](analysis/02_h2_report.md) |
-| Apakah harga tinggi mendorong petani menanam lebih banyak (cobweb)? | Tidak terdeteksi di data tahunan | [H5](analysis/04_h5_report.md) |
-| Berapa lama lonjakan berlangsung? | Lonjakan rawit nasional biasanya 1-2 bulan (7 dari 10). Cabai merah lebih lama, median 5 bulan | [H1b](analysis/10_h1b_report.md) |
-| Bisakah lonjakan dideteksi lebih awal? | Untuk cabai merah, sebagian: 59% episode besar mendapat peringatan minimal sebulan sebelumnya, alarmnya 1,8 kali lebih tepat dari acak, dengan false alarm lebih sedikit dari baseline. Untuk cabai rawit, belum | [H4](analysis/07_h4_report.md) |
-| Berapa biayanya bagi rumah tangga? | Sekitar Rp 5,5 triliun (merah) dan Rp 10,3 triliun (rawit) di atas harga normal selama bulan lonjakan Jan 2023 - Okt 2026, hanya dari konsumsi rumah tangga | [Skenario what-if](analysis/08_scenario_report.md) |
+| Kenapa harga tetap melonjak saat produksi surplus? | Panen yang banyak belum tentu sampai ke pasar. Di bulan pertama keempat lonjakan cabai rawit pada Jan 2023 - Agu 2026, pasokan ke Pasar Induk Kramat Jati 17-41% di bawah rata-rata tiga bulan sebelumnya, termasuk awal 2025 saat panen nasional di atas normal. Penyebab pasokan turun belum diketahui | [H8](analysis/12_h8_report.md) |
+| Apakah satu pasar mewakili Indonesia? | Tidak sepenuhnya. Untuk rawit, hubungannya terlihat di 6 dari 6 provinsi Jawa, tetapi hanya 10 dari 28 provinsi luar Jawa | [H8](analysis/12_h8_report.md) |
+| Apakah panen nasional turun saat harga melonjak? | Hanya di 3 dari 7 lonjakan rawit 2020-2025. Panen rawit tidak pernah di bawah kebutuhan rata-rata sebulan | [H7](analysis/11_h7_report.md) |
+| Apakah hanya satu-dua daerah yang mengalami lonjakan? | Tidak. Rata-rata 25 dari 34 provinsi ikut melonjak saat harga rawit nasional melonjak | [H3](analysis/03_h3_report.md) |
+| Apakah hujan berpengaruh? | Ikut berpengaruh untuk rawit: hujan yang lebih sedikit diikuti luas panen yang lebih kecil dan harga yang lebih tinggi beberapa bulan kemudian. Tetapi dari 10 lonjakan, 5 datang setelah bulan-bulan yang lebih basah | [H1](analysis/06_h1_report.md), [H1b](analysis/10_h1b_report.md), [H8](analysis/12_h8_report.md) |
+| Apakah Lebaran pemicunya? | Bulan Idulfitri tidak terbukti lebih mahal. Harga di bulan-bulan sekitarnya sering tinggi, tetapi penyebabnya belum bisa dipisahkan | [H6](analysis/05_h6_report.md) |
+| Apakah pedagang menahan harga? | Dari pedagang besar ke eceran, penurunan harga diteruskan hampir sama dengan kenaikan. Peran petani belum terbaca karena harga produsen PIHPS jarang diperbarui | [H2](analysis/02_h2_report.md) |
+| Apakah petani menambah tanam setelah harga tinggi? | Tidak terbukti untuk rawit, baik di data tahunan maupun bulanan | [H5](analysis/04_h5_report.md), [H8](analysis/12_h8_report.md) |
+| Berapa lama lonjakan rawit berlangsung? | 6 dari 9 lonjakan yang sudah selesai berlangsung 1-2 bulan. Lonjakan Sep-Okt 2026 belum dihitung karena data berhenti di Oktober | [H1b](analysis/10_h1b_report.md) |
+| Bisakah lonjakan dideteksi lebih awal? | Untuk cabai merah sebagian, untuk cabai rawit belum | [H4](analysis/07_h4_report.md) |
+| Berapa biayanya bagi rumah tangga? | Sekitar Rp 5,5 triliun (merah) dan Rp 10,3 triliun (rawit) selama bulan lonjakan Jan 2023 - Okt 2026, dengan anggapan jumlah yang dibeli tidak berubah | [Skenario what-if](analysis/08_scenario_report.md) |
 
 Rekomendasi akhir (R1-R9) dan usulan yang sengaja ditahan ada di [rekomendasi akhir](analysis/09_final_recommendations.md). Setiap rekomendasi terlacak ke hipotesis atau skenario di [requirements traceability matrix](docs/06_requirements_traceability_matrix.md).
 
@@ -26,14 +28,14 @@ Requirements dan desain:
 - [Project charter](docs/00_project_charter.md) dan [alur kerja proyek](docs/00_project_workflow.md)
 - [AS-IS process map rantai pasok](docs/01_as_is_process_map.md), [ERD core dataset](docs/02_erd_core_dataset.md), [data flow pipeline](docs/03_data_flow.md), [data dictionary](docs/04_data_dictionary.md)
 - [Rencana analisis](docs/05_analysis_plan.md) dan [requirements traceability matrix](docs/06_requirements_traceability_matrix.md)
-- [Decision log](docs/decision_log.md) (D-01 sampai D-68) dan [status proyek](docs/STATUS.md)
+- [Decision log](docs/decision_log.md) (D-01 sampai D-75) dan [status proyek](docs/STATUS.md)
 
 Data dan validasi:
 - Laporan audit completeness di `pipeline/audit/reports/`
 - Laporan transform di `pipeline/transform/reports/`
 - [Laporan validasi](pipeline/validate/reports/validation_report.md): cek struktur core dataset, reconciliation tahunan, cross-check angka bulanan PIHPS, spot-check acak terhadap sumber, dan hold-out validation imputation
 
-Analisis: [EDA](analysis/01_eda_report.md), laporan H1-H6, uji tambahan H1b setelah publikasi case study, skenario, dan rekomendasi di `analysis/`; chart di `analysis/figures/`, tabel di `analysis/tables/`.
+Analisis: [EDA](analysis/01_eda_report.md), laporan H1-H6, uji tambahan setelah publikasi case study (H1b, H7, H8), skenario, dan rekomendasi di `analysis/`; chart di `analysis/figures/`, tabel di `analysis/tables/`.
 
 ## Struktur repo
 
@@ -82,6 +84,10 @@ python -m analysis.h1_exploratory_merah
 python -m analysis.h4_early_warning
 python -m analysis.scenario_whatif
 python -m analysis.h1b_rain_short_term
+python -m analysis.h7_monthly_harvest
+python -m analysis.h8_supply_chain
+python -m analysis.h8b_representative
+python -m analysis.website_charts <folder tujuan>
 ```
 
 ## Sumber data
@@ -93,10 +99,12 @@ python -m analysis.h1b_rain_short_term
 | [NOAA Oceanic Niño Index](https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt) | El Niño / La Niña | 2018 - ASO 2026 |
 | [BDSP Kementan](https://bdsp2.pertanian.go.id/bdsp/id/lokasi) | Produksi dan luas panen tahunan per provinsi dan kabupaten | 2018 - 2025 |
 | [Buletin Konsumsi Pangan, Pusdatin Kementan](https://satudata.pertanian.go.id/) | Produksi bulanan nasional (realisasi SPH-BPS), prognosa produksi dan kebutuhan (Bapanas), konsumsi per kapita Susenas, jumlah penduduk BPS | Edisi 2020 - 2026 |
+| Statistik Hortikultura, BPS | Produksi dan luas panen nasional per bulan | 2020 - 2025 |
+| [Statistik Terkini Ekonomi Pertanian, Pusdatin Kementan](https://satudata.pertanian.go.id/) | Pasokan dan harga cabai per bulan di Pasar Induk Kramat Jati | Jan 2023 - Agu 2026 |
 | Kalender hari besar | Idulfitri, Iduladha, Natal-Tahun Baru, cuti bersama; disusun sendiri dengan tingkat verifikasi per tanggal | 2018 - 2026 |
 
 Tanggal extraction, request, dan hash setiap file raw dicatat di file metadata di sebelahnya (`*.meta.json`).
 
 ## Keterbatasan utama
 
-Hasil analisis adalah asosiasi yang konsisten, bukan bukti kausal. Cuaca berasal dari reanalysis, bukan stasiun. Produksi hanya tersedia tahunan. Harga produsen PIHPS jarang diperbarui. Angka redaman di skenario adalah asumsi, karena data intervensi tidak tersedia. Rincian per analisis ada di bagian keterbatasan setiap laporan.
+Hasil analisis adalah asosiasi yang konsisten, bukan bukti kausal. Cuaca berasal dari reanalysis, bukan stasiun. Produksi per provinsi hanya tersedia tahunan; data bulanan hanya untuk tingkat nasional. Data pasokan hanya dari satu pasar induk di Jakarta. Harga produsen PIHPS jarang diperbarui. Angka redaman di skenario adalah asumsi, karena data intervensi tidak tersedia. Rincian per analisis ada di bagian keterbatasan setiap laporan.
