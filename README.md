@@ -1,5 +1,7 @@
 # Harga Cabai Melonjak di Tengah Surplus Produksi
 
+**Baca ceritanya: [Bahasa Indonesia](https://muhammadfaskulfatan.github.io/projects/harga-cabai.html) | [English](https://muhammadfaskulfatan.github.io/projects/chili-prices.html)**
+
 Kalau produksi cabai nasional cukup, kenapa harga tetap melonjak di banyak daerah?
 
 Proyek ini menjawab pertanyaan itu dari data publik 2019-2026 untuk cabai merah dan cabai rawit di 34 provinsi. Ini portfolio project Business Analyst / Data Analyst yang dikerjakan end-to-end: problem framing, requirements, desain, pipeline data, validasi, uji hipotesis, skenario, dan rekomendasi. Setiap temuan bisa ditelusuri ke data, kode, dan keputusan di repository ini.
